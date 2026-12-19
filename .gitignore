@@ -1,0 +1,35 @@
+# ---- large datasets & experiment artifacts (NOT uploaded) ----
+/data/*
+!/data/tools/
+/results/
+/results_smoke/
+/preset/
+/papers/
+
+# ---- model weights / checkpoints ----
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.npz
+*.npy
+
+# ---- python caches ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- logs & temp outputs ----
+*.log
+*.done
+nohup.out
+*.tmp
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
