@@ -1,0 +1,33 @@
+=== val GDPO step 50 ===
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+   lpips: 0.2733
+   dists: 0.1285
+    psnr: 26.4256
+    ssim: 0.4996
+       n: 1
+=== val GDPO step 75 ===
+=== val GDPO step 125 ===
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+   lpips: 0.2422
+   dists: 0.1325
+    psnr: 22.9794
+    ssim: 0.5143
+       n: 50
+=== TEST200 baseline 30k_ag ===
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+   lpips: 0.2201
+   dists: 0.1151
+    psnr: 23.8713
+    ssim: 0.5859
+       n: 200
+=== TEST200 GDPO step100 ===
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+   lpips: 0.2143
+   dists: 0.1153
+    psnr: 24.1698
+    ssim: 0.5991
+       n: 200

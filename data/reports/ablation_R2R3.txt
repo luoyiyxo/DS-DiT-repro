@@ -1,0 +1,29 @@
+############ R2_musiq : --w_lpips 1.0 --w_ssim 0.5 --w_dists 0.0 --w_musiq 1.0 ############
+step   98/100 | r +0.2363 (sd 0.0140) | adv_sd 0.93 | S +0.00034 | loss 0.8789 | dMSE +0.00002 | gnorm 5.522e+00 | peak 8.0G | 4088s
+step   99/100 | r +0.1871 (sd 0.0108) | adv_sd 0.92 | S +0.00062 | loss 1.0483 | dMSE +0.00007 | gnorm 7.524e+00 | peak 8.0G | 4130s
+step  100/100 | r +0.0501 (sd 0.0162) | adv_sd 0.94 | S +0.00012 | loss 0.7557 | dMSE +0.00004 | gnorm 4.147e+00 | peak 8.0G | 4171s
+50 images: preset/output/abl_R2_musiq vs data/grpo_val/HR
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+Loading pretrained model MUSIQ from data/grpo_weights/musiq_koniq_ckpt-e95806b9.pth
+  loaded pyiqa metric: musiq
+   lpips: 0.2448
+   dists: 0.1296
+    psnr: 22.4634
+    ssim: 0.4903
+   musiq: 53.6927
+       n: 50
+############ R3_percep : --w_lpips 1.0 --w_ssim 0.0 --w_dists 1.0 --w_musiq 1.0 ############
+step   98/100 | r +0.2816 (sd 0.0153) | adv_sd 0.94 | S +0.00044 | loss 0.9350 | dMSE +0.00001 | gnorm 5.721e+00 | peak 8.0G | 4096s
+step   99/100 | r +0.2878 (sd 0.0119) | adv_sd 0.92 | S +0.00017 | loss 0.7797 | dMSE -0.00003 | gnorm 5.250e+00 | peak 8.0G | 4138s
+step  100/100 | r +0.1376 (sd 0.0172) | adv_sd 0.95 | S +0.00017 | loss 0.7806 | dMSE -0.00002 | gnorm 5.658e+00 | peak 8.0G | 4180s
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+Loading pretrained model MUSIQ from data/grpo_weights/musiq_koniq_ckpt-e95806b9.pth
+  loaded pyiqa metric: musiq
+   lpips: 0.2460
+   dists: 0.1296
+    psnr: 22.3919
+    ssim: 0.4872
+   musiq: 54.1052
+       n: 50

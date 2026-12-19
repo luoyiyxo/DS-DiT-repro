@@ -1,0 +1,30 @@
+=== grpo_model_000050  02:30:53
+  loaded pyiqa metric: lpips
+   lpips: 0.2679
+    psnr: 22.4758
+    ssim: 0.4773
+       n: 50
+=== grpo_model_000100  02:35:53
+  loaded pyiqa metric: lpips
+   lpips: 0.2701
+    psnr: 22.4498
+    ssim: 0.4760
+       n: 50
+=== grpo_model_000150  02:40:52
+  loaded pyiqa metric: lpips
+   lpips: 0.2693
+    psnr: 22.4563
+    ssim: 0.4764
+       n: 50
+=== grpo_model_000200  02:45:51
+  loaded pyiqa metric: lpips
+   lpips: 0.2692
+    psnr: 22.4558
+    ssim: 0.4764
+       n: 50
+=== grpo_model_000250  02:50:50
+  loaded pyiqa metric: lpips
+   lpips: 0.2685
+    psnr: 22.4639
+    ssim: 0.4768
+       n: 50

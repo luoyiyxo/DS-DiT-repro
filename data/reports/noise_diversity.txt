@@ -1,0 +1,10 @@
+00004.png | LPIPS mean 0.2796 sd 0.00331 (min 0.2727 max 0.2842) | reward sd 0.00385
+00005.png | LPIPS mean 0.2010 sd 0.00523 (min 0.1914 max 0.2074) | reward sd 0.00692
+00007.png | LPIPS mean 0.2616 sd 0.00320 (min 0.2556 max 0.2670) | reward sd 0.00280
+00012.png | LPIPS mean 0.2365 sd 0.00425 (min 0.2278 max 0.2410) | reward sd 0.00477
+00014.png | LPIPS mean 0.2406 sd 0.00568 (min 0.2327 max 0.2508) | reward sd 0.00650
+
+mean within-group LPIPS sd = 0.00433 | reward sd = 0.00497
+  > 0.005 LPIPS sd -> GDPO has signal (ODE noise diversity sufficient)
+  0.001-0.005 -> weak; consider SDE sampling for more diversity
+  < 0.001 -> near-deterministic; ODE GDPO will fail, need SDE

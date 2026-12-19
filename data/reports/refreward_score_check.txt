@@ -1,0 +1,6 @@
+# RefReward-SR reward check (10 val images, mode=fast)
+mean score: base 1.010 | gdpo 0.970 | HR 1.504
+sd:         base 0.508 | gdpo 0.445 | HR 0.342
+GDPO scored higher than base on 0/10 images
+mean(GDPO-base) = -0.040
+HR highest on 10/10 images

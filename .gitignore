@@ -6,6 +6,13 @@
 /preset/
 /papers/
 
+# ---- experiment reports: keep summaries (md/txt/figures), drop raw sweep images ----
+!/data/reports/
+/data/reports/*
+!/data/reports/*.md
+!/data/reports/*.txt
+!/data/reports/*.png
+
 # ---- model weights / checkpoints ----
 *.pt
 *.pth

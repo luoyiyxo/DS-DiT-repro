@@ -1,0 +1,30 @@
+# Data discrimination check (20 val images, gamma=1.0)
+mean candidate LPIPS spread (max-min) = 0.7501
+mean Spearman(LPIPS, ref-aware) = 0.513  (1.0 = identical ranking, low = ref-aware adds signal)
+refcopy mean rank: by LPIPS 6.00/7 | by ref-aware 7.00/7  (7=worst)
+
+per-image example (first 3):
+  00004.png rho=0.43
+    bicubic  LPIPS 0.7291 | Qref -0.0021
+    refcopy  LPIPS 0.4961 | Qref -0.0839
+    w1.0     LPIPS 0.2849 | Qref -0.0024
+    w1.2     LPIPS 0.2742 | Qref -0.0024
+    w1.8     LPIPS 0.2935 | Qref -0.0031
+    gdpo     LPIPS 0.2785 | Qref -0.0023
+    HR       LPIPS 0.0000 | Qref -0.0000
+  00005.png rho=0.86
+    bicubic  LPIPS 0.6438 | Qref -0.0061
+    refcopy  LPIPS 0.6032 | Qref -0.1445
+    w1.0     LPIPS 0.2136 | Qref -0.0051
+    w1.2     LPIPS 0.2084 | Qref -0.0053
+    w1.8     LPIPS 0.2440 | Qref -0.0075
+    gdpo     LPIPS 0.1997 | Qref -0.0050
+    HR       LPIPS 0.0000 | Qref -0.0000
+  00007.png rho=0.43
+    bicubic  LPIPS 0.7222 | Qref -0.0030
+    refcopy  LPIPS 0.4480 | Qref -0.0528
+    w1.0     LPIPS 0.2613 | Qref -0.0034
+    w1.2     LPIPS 0.2540 | Qref -0.0034
+    w1.8     LPIPS 0.2856 | Qref -0.0044
+    gdpo     LPIPS 0.2521 | Qref -0.0032
+    HR       LPIPS 0.0000 | Qref -0.0000

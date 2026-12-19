@@ -1,0 +1,25 @@
+=== baseline w1.2 (no LoRA) ===
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+   lpips: 0.2446
+   dists: 0.1298
+    psnr: 22.5002
+    ssim: 0.4919
+       n: 50
+=== GDPO step 50 ===
+=== GDPO step 100 ===
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+   lpips: 0.2408
+   dists: 0.1307
+    psnr: 22.8239
+    ssim: 0.5072
+       n: 50
+=== GDPO step 150 ===
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+   lpips: 0.2445
+   dists: 0.1344
+    psnr: 23.0927
+    ssim: 0.5194
+       n: 50

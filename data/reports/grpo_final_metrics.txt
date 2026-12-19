@@ -1,0 +1,20 @@
+##### grpo_best  (grpo_model_000050, no AG)
+200 images: preset/output/grpo_best vs data/test_subset/HR
+Loading pretrained model LPIPS from data/grpo_weights/LPIPS_v0.1_alex-df73285e.pth
+  loaded pyiqa metric: lpips
+
+=== results ===
+   lpips: 0.2480
+    psnr: 23.5273
+    ssim: 0.5675
+       n: 200
+##### grpo_best_ag  (grpo_model_000050, AG w=1.2)
+200 images: preset/output/grpo_best_ag vs data/test_subset/HR
+Loading pretrained model LPIPS from data/grpo_weights/LPIPS_v0.1_alex-df73285e.pth
+  loaded pyiqa metric: lpips
+
+=== results ===
+   lpips: 0.2403
+    psnr: 23.4147
+    ssim: 0.5631
+       n: 200

@@ -1,0 +1,11 @@
+step   98/100 | r -0.4067 (sd 0.0081) | adv_sd 0.89 | S -0.00096 | loss 0.3246 | dMSE -0.00027 | gnorm 3.139e+00 | peak 7.9G | 4100s
+step   99/100 | r -0.5683 (sd 0.0032) | adv_sd 0.76 | S +0.00089 | loss 1.2351 | dMSE +0.00019 | gnorm 8.135e+00 | peak 7.9G | 4141s
+step  100/100 | r -0.5223 (sd 0.0069) | adv_sd 0.87 | S -0.00005 | loss 0.6679 | dMSE +0.00016 | gnorm 4.334e+00 | peak 7.9G | 4183s
+50 images: preset/output/abl_R1_dists vs data/grpo_val/HR
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+   lpips: 0.2412
+   dists: 0.1301
+    psnr: 22.7058
+    ssim: 0.5019
+       n: 50

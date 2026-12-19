@@ -1,0 +1,7 @@
+# Rotation probe (10 val images, AG omega=1.2)
+angle(deg)  meanLPIPS   vs aligned
+         0     0.2554        +0.0%
+         5     0.2605        +2.0%
+        10     0.2647        +3.7%
+        20     0.2701        +5.8%
+        45     0.2751        +7.7%

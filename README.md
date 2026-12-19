@@ -107,6 +107,31 @@ bash run_R1.sh   # end-to-end reward-mixing ablation (R2/R3 in run_R2R3.sh, R4 i
 
 ---
 
+## Results
+
+Full write-ups live in [`data/reports/`](data/reports) (Chinese):
+[`research_report.md`](data/reports/research_report.md) (overall),
+[`l1_report.md`](data/reports/l1_report.md) (baseline reproduction),
+[`grpo_report.md`](data/reports/grpo_report.md) +
+[`grpo_vs_l1.md`](data/reports/grpo_vs_l1.md) (gate-GRPO). Small metric summaries
+(ablations R1–R4, sweeps, probes) are the `.txt` files in the same folder.
+
+Headline findings (same 200-image test subset, same seed, paired per image):
+
+| Route | Result |
+|---|---|
+| Baseline (30k + AG) | LPIPS 0.2201 / PSNR 23.87 / SSIM 0.5859 — within the paper's magnitude (LPIPS 0.220 vs 0.217) on 2.3% of the training budget. |
+| **Gate-GRPO** (negative) | LPIPS 0.2250 → **0.2480** (+10.2%): the gate has ~zero local leverage, REINFORCE variance explodes. A clear, mechanism-explained null result. |
+| Per-image adaptive ω (negative) | Headroom ≈ 0.002 — no usable signal. |
+| **GDPO + LoRA (Route C)** | LPIPS 0.2194 → **0.2143** (−2.3%, p=8e-15, 71.5% win), PSNR **+0.28 dB** (p=1e-108, per-image 100% win), SSIM +0.013, DISTS flat; cost MUSIQ −2.36 (perception–fidelity trade-off). |
+
+Reward-mixing ablations (R1–R4) show a simple fidelity reward is best; NR /
+perceptual terms just push the model to the other end of the trade-off.
+
+![GDPO qualitative comparison](data/reports/gdpo_qualitative.png)
+
+---
+
 ## Notes
 
 - The GRPO checkpoint shares the original key layout, so `infer_sr.py` runs it

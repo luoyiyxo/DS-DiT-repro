@@ -1,0 +1,48 @@
+=== matched-seed base baseline (test200, omega1.2) ===
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+Loading pretrained model MUSIQ from data/grpo_weights/musiq_koniq_ckpt-e95806b9.pth
+  loaded pyiqa metric: musiq
+   lpips: 0.2194
+   dists: 0.1154
+    psnr: 23.8860
+    ssim: 0.5864
+   musiq: 50.4582
+       n: 200
+=== R0 (test200, omega1.2) ===
+  loaded pyiqa metric: lpips
+  loaded pyiqa metric: dists
+Loading pretrained model MUSIQ from data/grpo_weights/musiq_koniq_ckpt-e95806b9.pth
+  loaded pyiqa metric: musiq
+   lpips: 0.2143
+   dists: 0.1153
+    psnr: 24.1698
+    ssim: 0.5991
+   musiq: 48.1012
+       n: 200
+=== paired lpips : base vs R0 ===
+Loading pretrained model LPIPS from data/grpo_weights/LPIPS_v0.1_alex-df73285e.pth
+# Paired comparison: lpips  (n=200)
+A = preset/output/base_test_matched
+B = preset/output/R0_test
+mean A = 0.21936 | mean B = 0.21427 | mean delta(B-A) = -0.00509
+B better on 143/200 images (71.5%)
+paired t-test: t=-8.405, p=8.131e-15
+Wilcoxon signed-rank: p=1.151e-13
+=== paired dists : base vs R0 ===
+Loading pretrained model DISTS from data/grpo_weights/DISTS_weights-f5e65c96.pth
+# Paired comparison: dists  (n=200)
+A = preset/output/base_test_matched
+B = preset/output/R0_test
+mean A = 0.11538 | mean B = 0.11535 | mean delta(B-A) = -0.00003
+B better on 88/200 images (44.0%)
+paired t-test: t=-0.133, p=0.8944
+Wilcoxon signed-rank: p=0.6517
+=== paired psnr : base vs R0 ===
+# Paired comparison: psnr  (n=200)
+A = preset/output/base_test_matched
+B = preset/output/R0_test
+mean A = 23.88595 | mean B = 24.16978 | mean delta(B-A) = +0.28384
+B better on 200/200 images (100.0%)
+paired t-test: t=46.425, p=1.014e-108
+Wilcoxon signed-rank: p=1.436e-34
